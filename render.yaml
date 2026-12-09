@@ -3,7 +3,7 @@ services:
     name: lost-found-detective
     env: node
     plan: free
-    buildCommand: npm install && npm --prefix client install && npm run build
+    buildCommand: npm install && npm --prefix client install --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /health
     envVars:
