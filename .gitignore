@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+client/dist/
+client/build/
+
+# Database & Local Storage
+*.db
+*.sqlite
+*.sqlite3
+server/data/*
+!server/data/.gitkeep
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Large model weights / binaries
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.safetensors
+*.h5
+*.tflite
+
+# Logs, Archives & OS files
+*.log
+npm-debug.log*
+*.zip
+.DS_Store
+Thumbs.db
